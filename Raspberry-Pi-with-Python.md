@@ -27,7 +27,7 @@
 
 ### 启动树莓派
 
-![启动画面](http://shumeipai.nxez.com/wp-content/uploads/2013/09/20190417183639482.mp4?_=1)
+[启动画面-视频](http://shumeipai.nxez.com/wp-content/uploads/2013/09/20190417183639482.mp4?_=1)
 
 ### 初始化设置
 
