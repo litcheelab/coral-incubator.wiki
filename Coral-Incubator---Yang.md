@@ -17,9 +17,13 @@
 ### Day 3
 * Website build up (in Github Wiki)
 
-***
-### Sample Techniques:
+* Note taking with Markdown (Github built-in)
 
+***
+### Sample Techniques: 
+* 网页链接：
 > [Get started with Bootstrap](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
+
+* 图片功能：
 
 ![Temp sensor](https://cdn.instructables.com/FCW/57DV/J3AF8RC6/FCW57DVJ3AF8RC6.LARGE.jpg?auto=webp)
