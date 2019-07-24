@@ -27,4 +27,6 @@
 
 * 图片功能：
 
+![AGV](https://github.com/yangyang9802/coral-incubator/blob/master/img-02.jpeg?raw=true)
+
 ![Temp sensor](https://cdn.instructables.com/FCW/57DV/J3AF8RC6/FCW57DVJ3AF8RC6.LARGE.jpg?auto=webp)
