@@ -12,6 +12,7 @@
 
 ![Website contents](https://github.com/yangyang9802/coral-incubator/blob/master/WechatIMG32.png?raw=true)
 
+> You can find the template here: [Website Template page](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
 ***
 ### Day 3
 * Website build up (in Github Wiki)
