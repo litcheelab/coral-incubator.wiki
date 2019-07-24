@@ -1,0 +1,24 @@
+# Coral Incubator
+
+> ## By Yang
+
+### Day 1
+* Project background information and company visit
+* Project planing and timetable
+***
+### Day 2
+* Website design and build up
+* Show case in Wiki or Code section
+
+![Website contents](https://github.com/yangyang9802/coral-incubator/blob/master/WechatIMG32.png?raw=true)
+
+***
+### Day 3
+* Website build up (in Github Wiki)
+
+***
+### Sample Techniques:
+
+> [Get started with Bootstrap](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
+
+![Temp sensor](https://cdn.instructables.com/FCW/57DV/J3AF8RC6/FCW57DVJ3AF8RC6.LARGE.jpg?auto=webp)
