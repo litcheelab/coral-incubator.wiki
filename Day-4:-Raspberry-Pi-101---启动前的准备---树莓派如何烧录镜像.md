@@ -41,3 +41,5 @@ Win32DiskImager软件：[下载地址](https://pan.baidu.com/s/1Qt8km7Rdyqbk-uQp
 如果你有HDMI接口显示器的话，可以把内存卡直接插到树莓派上，连接显示器鼠标，直接通电启动。
 
 ***
+接下来继续下一节课程：[启动树莓派](https://github.com/litcheelab/coral-incubator/wiki/Day-4%EF%BC%9ARaspberry-Pi-101---%E4%BA%86%E8%A7%A3%E6%A0%91%E8%8E%93%E6%B4%BE%E5%92%8C%E5%90%AF%E5%8A%A8)
+***
