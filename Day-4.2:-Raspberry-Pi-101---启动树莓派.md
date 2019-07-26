@@ -1,6 +1,6 @@
 ### 本节我们将讲解树莓派如何烧录镜像，这也是使用树莓派的第一步。
 
-首先需要**安装Raspbian** - 树莓派的官方系统 [Raspbian系统下载](https://www.raspberrypi.org/downloads/raspbian/)
+首先需要**安装Raspbian** - 树莓派的官方系统 [Raspbian系统下载](https://www.：.org/downloads/raspbian/)
 
 这里有三种版本的镜像：
 
@@ -70,4 +70,8 @@ Win32DiskImager软件：[下载地址](https://pan.baidu.com/s/1Qt8km7Rdyqbk-uQp
 
 ***
 如果你有HDMI接口显示器的话，可以把内存卡直接插到树莓派上，连接显示器鼠标，直接通电启动。
+***
+
+安装中文：[链接文章](http://shumeipai.nxez.com/2016/03/13/how-to-make-raspberry-pi-display-chinese.html)
+
 ***
