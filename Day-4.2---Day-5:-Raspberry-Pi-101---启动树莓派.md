@@ -1,6 +1,6 @@
 ## 本节讲解树莓派第一步-如何安装系统
 
-### 格式化内存卡
+### 格式化内存卡 （MicroSD）
 
 SD Formatter 4.0 软件 [下载地址](https://pan.baidu.com/s/1l54wL7f8TjQE1nll0bC4Qg)
 
